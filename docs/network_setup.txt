@@ -1,0 +1,32 @@
+NETWORK SETUP
+=============
+
+Physical connection:
+
+Fedora 44 Sender
+        |
+        | RJ45 Ethernet
+        |
+Ubuntu 22.04 Receiver
+
+
+Sender:
+IP address = 192.168.1.10
+
+Receiver:
+IP address = 192.168.1.20
+
+Subnet:
+255.255.255.0
+
+Network:
+192.168.1.0/24
+
+Transport:
+TCP
+
+TCP port:
+5000
+
+Ubuntu Ethernet interface:
+enp0s25

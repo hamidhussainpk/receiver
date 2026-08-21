@@ -1,0 +1,40 @@
+CAMERA CAPTURE SETUP
+====================
+
+Operating system:
+Fedora 44
+
+Camera:
+USB camera
+
+Linux device:
+ /dev/video0
+
+Interface:
+V4L2
+
+Resolution:
+640 x 480
+
+Pixel format:
+YUYV 4:2:2
+
+Frame size:
+614400 bytes
+
+Calculation:
+
+640 x 480 x 2
+= 614400 bytes
+
+V4L2 buffers:
+4 memory-mapped buffers
+
+Successful test:
+100 frames captured
+
+Approximate frame rate:
+30 FPS
+
+The average Y value changes with scene changes,
+confirming that actual camera data is being captured.

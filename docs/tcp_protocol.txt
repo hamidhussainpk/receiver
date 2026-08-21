@@ -1,0 +1,48 @@
+TCP VIDEO FRAME TRANSFER
+========================
+
+Sender:
+Fedora 44
+
+Receiver:
+Ubuntu 22.04
+
+Protocol:
+TCP
+
+Port:
+5000
+
+Frame format:
+Raw YUYV
+
+Resolution:
+640 x 480
+
+Frame size:
+614400 bytes
+
+For each frame:
+
+Camera
+  |
+  v
+V4L2
+  |
+  v
+YUYV memory buffer
+  |
+  v
+TCP send()
+  |
+  v
+RJ45 Ethernet
+  |
+  v
+TCP recv()
+  |
+  v
+Receiver memory buffer
+
+The receiver uses recv_all() to ensure that
+the complete 614400-byte frame is received.

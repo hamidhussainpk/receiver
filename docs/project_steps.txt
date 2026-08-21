@@ -1,0 +1,98 @@
+CAMERA RJ45 PROJECT
+===================
+
+STEP 1
+------
+USB camera connected to Fedora 44.
+
+STEP 2
+------
+Camera detected as:
+
+/dev/video0
+
+STEP 3
+------
+V4L2 C capture implemented.
+
+STEP 4
+------
+Camera capture tested successfully.
+
+Resolution:
+640 x 480
+
+Pixel format:
+YUYV 4:2:2
+
+Frame size:
+614400 bytes
+
+V4L2 buffers:
+4
+
+Frames captured:
+100
+
+Frame rate:
+approximately 30 FPS
+
+STEP 5
+------
+RJ45 Ethernet connection configured.
+
+Fedora sender:
+192.168.1.10
+
+Ubuntu receiver:
+192.168.1.20
+
+STEP 6
+------
+TCP receiver created on Ubuntu.
+
+TCP port:
+5000
+
+STEP 7
+------
+TCP sender will be connected to the V4L2
+camera buffer.
+
+STEP 8
+------
+Live YUYV frames will be transferred:
+
+Camera
+  |
+V4L2
+  |
+YUYV buffer
+  |
+TCP
+  |
+RJ45
+  |
+TCP receiver
+  |
+YUYV frame
+
+STEP 9
+------
+Verify received frames.
+
+STEP 10
+-------
+Measure:
+
+FPS
+Bandwidth
+Latency
+Dropped frames
+
+STEP 11
+-------
+Future stage:
+
+WebRTC implementation.
+

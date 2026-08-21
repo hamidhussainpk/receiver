@@ -1,0 +1,32 @@
+CAMERA CAPTURE TEST
+===================
+
+Status: SUCCESS
+
+Device:
+ /dev/video0
+
+Resolution:
+640 x 480
+
+Pixel format:
+YUYV 4:2:2
+
+Frame size:
+614400 bytes
+
+V4L2 buffers:
+4
+
+Frames captured:
+100
+
+Frame rate:
+approximately 30 FPS
+
+Observation:
+Average Y values changed when the scene changed.
+
+Conclusion:
+The V4L2 C program successfully captured real
+camera frames.

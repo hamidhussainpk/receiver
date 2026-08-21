@@ -1,0 +1,65 @@
+TESTING PLAN
+============
+
+TEST 1
+------
+Check USB camera:
+
+v4l2-ctl --list-devices
+
+
+TEST 2
+------
+Check camera device:
+
+ls -l /dev/video0
+
+
+TEST 3
+------
+V4L2 capture:
+
+640 x 480
+YUYV
+614400 bytes/frame
+
+
+TEST 4
+------
+Check Ethernet:
+
+ping 192.168.1.10
+
+
+TEST 5
+------
+Check TCP receiver:
+
+TCP port 5000
+
+
+TEST 6
+------
+Connect Fedora sender.
+
+
+TEST 7
+------
+Transfer 100 frames.
+
+
+TEST 8
+------
+Verify:
+
+100 frames received.
+
+
+TEST 9
+------
+Check received YUYV file.
+
+
+TEST 10
+-------
+Measure network performance.

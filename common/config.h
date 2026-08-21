@@ -1,0 +1,17 @@
+#ifndef CONFIG_H
+#define CONFIG_H
+
+#define SERVER_IP "192.168.1.20"
+#define TCP_PORT 5000
+
+#define FRAME_WIDTH 640
+#define FRAME_HEIGHT 480
+
+#define BYTES_PER_PIXEL 2
+
+#define FRAME_SIZE \
+    (FRAME_WIDTH * FRAME_HEIGHT * BYTES_PER_PIXEL)
+
+#define TOTAL_FRAMES 100
+
+#endif
